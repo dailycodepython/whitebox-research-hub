@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+\title{\textbf{Adaptive Conformal Risk Control via Kac--Cheung $q$-Calculus}}
+\author{Independent Researcher \\ \texttt{https://github.com}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We propose a computationally efficient ($O(1)$), white-box framework for tail-risk estimation (\text{VaR} and \text{Expected Shortfall}) combining Kac--Cheung $q$-exponential tails with Adaptive Conformal Inference (\texttt{q-ACI}). Validated across multiple asset classes and bear market regimes, our approach eliminates heavy MLE optimization while outperforming \text{GJR-GARCH(1,1)} baselines in conditional coverage.
+\end{abstract}
+
+\section{Introduction}
+% Введение и мотивация (Math over brute compute)
+
+\section{Related Work}
+% Автоматические ссылки из master_references.bib:
+Classical conformal prediction \citep{vovk2022algorithmic} and its adaptive extensions \citep{gibbs2021adaptive} provide finite-sample coverage guarantees without distributional assumptions. Recent advances integrate optimal transport \citep{thurin2025optimal, gushchin2024light} and heavy-tailed online learning \citep{shibukawa2026prediction}...
+
+\section{Methodology}
+% Математический аппарат (q-экспонента, интеграл Джексона, обновление квантилей)
+
+\section{Experimental Setup and Results}
+% Таблицы Pinball Loss, FZ0, тесты Кристофферсена и Диболда — Мариано \citep{fissler2016higher, christoffersen1998evaluating, diebold1995comparing}
+
+\section{Ablation Study and Limitations}
+% Честный разбор границ применимости
+
+\section{Conclusion}
+
+\bibliographystyle{plainnat}
+\bibliography{master_references}
+
+\end{document}
